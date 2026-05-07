@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+:root {
+  --brand-primary: #1B5E7B;
+  --brand-dark: #0F3A4D;
+  --brand-light: #E8F4F8;
+  --brand-accent: #C8A951;
+  --brand-warm: #F5E6C8;
+  --text-primary: #1A1A1A;
+  --text-secondary: #555555;
+  --bg-light: #FAFAFA;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  color: var(--text-primary);
+}
+
+/* WhatsApp floating button */
+.whatsapp-float {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  width: 60px;
+  height: 60px;
+  background: #25D366;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+  z-index: 1000;
+  transition: transform 0.2s;
+  cursor: pointer;
+}
+.whatsapp-float:hover { transform: scale(1.1); }
+
+/* Hero gradient */
+.hero-gradient {
+  background: linear-gradient(135deg, var(--brand-dark) 0%, var(--brand-primary) 50%, #2980B9 100%);
+}
+
+/* Section fade pattern */
+.section-pattern {
+  background-image: radial-gradient(circle at 1px 1px, rgba(27,94,123,0.05) 1px, transparent 0);
+  background-size: 40px 40px;
+}
+
+/* Animate on scroll placeholder */
+.fade-up {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeUp 0.6s ease forwards;
+}
+@keyframes fadeUp {
+  to { opacity: 1; transform: translateY(0); }
+}
